@@ -38,12 +38,12 @@ dependencies {
   testCompileOnly("org.projectlombok:lombok:1.18.48")
   testAnnotationProcessor("org.projectlombok:lombok:1.18.48")
 
-  compileOnly("org.json:json:20260814")
+  compileOnly("org.json:json:20261213")
   compileOnly("commons-io:commons-io:2.22.0")
 
-  compileOnly("org.springframework.boot:spring-boot-starter-web:4.2.0")
+  compileOnly("org.springframework.boot:spring-boot-starter-web:4.2.1")
 
-  compileOnly("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261110.1")
+  compileOnly("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261228.1")
 }
 
 tasks.test {
